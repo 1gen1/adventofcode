@@ -1,0 +1,13 @@
+password_start = 60
+password_length = 8
+string = 'abcde'
+step = 1
+
+while len(string) < (password_start + password_length - 1):
+    addend = string[(step-1):(step*2-1)]
+    addend = addend[::-1]
+    string = string + addend
+    step = step + 1
+    
+answer = string[password_start - 1:(password_start + password_length - 1)]
+print(answer)
